@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.18)
 project(voicechanger C CXX ASM)
 include(FetchContent)
-FetchContent_Declare(dobby GIT_REPOSITORY https://github.com/jmpews/Dobby.git GIT_TAG master)
+FetchContent_Declare(dobby GIT_REPOSITORY https://github.com/jmpews/Dobby.git GIT_TAG 52cc0286d9709ede91ac84d7260de21d2273b0af)
 FetchContent_MakeAvailable(dobby)
 add_library(voicechanger SHARED voicechanger.cpp)
 target_include_directories(voicechanger PRIVATE ${dobby_SOURCE_DIR}/include)
