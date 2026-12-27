@@ -61,5 +61,5 @@ __attribute__((constructor)) static void init() {
     if (!bass) return;
     void* rs = dlsym(bass, "BASS_RecordStart");
     setDSP = (SetDSP_t)dlsym(bass, "BASS_ChannelSetDSP");
-    if (rs && setDSP) DobbyHook(rs, (void*)hookRecordStart, (void**)&origRecordStart);
+    //if (rs && setDSP) DobbyHook(rs, (void*)hookRecordStart, (void**)&origRecordStart);
 }
